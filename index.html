@@ -111,7 +111,7 @@ body {
 
 		<script>
 // index.pck 超過 GitHub 單檔上限，切成幾塊，讀取時接回去
-const PCK_PARTS = ['index.pck.part0', 'index.pck.part1', 'index.pck.part2', 'index.pck.part3', 'index.pck.part4'], PCK_SIZE = 448896132, realFetch = window.fetch.bind(window);
+const PCK_PARTS = ['index.pck.part0', 'index.pck.part1', 'index.pck.part2', 'index.pck.part3', 'index.pck.part4'], PCK_SIZE = 448896964, realFetch = window.fetch.bind(window);
 window.fetch = function (input, init) {
 	const url = typeof input === 'string' ? input : input.url;
 	if (!url.split('?')[0].endsWith('index.pck')) return realFetch(input, init);
@@ -134,7 +134,7 @@ window.fetch = function (input, init) {
 </script>
 <script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":448896132,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":448896964,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
